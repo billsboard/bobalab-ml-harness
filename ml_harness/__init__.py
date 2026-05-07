@@ -14,7 +14,16 @@ Typical usage:
 
 from ml_harness.game import Game
 from ml_harness.env import GameEnv
+from ml_harness.js_game import JsGame, JsGameError
 from ml_harness.agents.q_learning import QLearningAgent
 from ml_harness.harness import run, evaluate
 
-__all__ = ["Game", "GameEnv", "QLearningAgent", "run", "evaluate"]
+__all__ = [
+    "Game",
+    "GameEnv",
+    "JsGame",
+    "JsGameError",
+    "QLearningAgent",
+    "run",
+    "evaluate",
+]
